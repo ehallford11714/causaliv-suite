@@ -1,0 +1,22 @@
+# CausalIVSuite SOTA map (canvas data)
+
+Inline snapshot of implemented vs roadmap coverage for the comprehensive suite.
+
+## Intent routing
+
+| Intent | Branch | Status |
+| iv_identify | strict IV | shipped |
+| treatment_lift | IV lift | shipped |
+| panel_did | DiD | shipped |
+| dynamics_pde | PDE proxy | shipped (damped drift) |
+| kpi_explore | EDA/KPI | shipped |
+
+## Estimands
+
+| Method | Status |
+| Wald 2SLS | shipped |
+| First-stage F / placebo | shipped |
+| Classic DiD | shipped |
+| Deep IV / DML-IV | roadmap |
+| Event study / SDID | roadmap |
+| Learned SLM router | roadmap (registry hook only) |

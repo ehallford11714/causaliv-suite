@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="CausalIVSuite">
+  <defs>
+    <linearGradient id="ivBg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A3412"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#ivBg)"/>
+  <circle cx="32" cy="64" r="14" fill="#FDBA74"/>
+  <circle cx="64" cy="64" r="14" fill="#FCD34D"/>
+  <circle cx="96" cy="64" r="14" fill="#FED7AA"/>
+  <path d="M46 64 H50" stroke="#FFF7ED" stroke-width="4" stroke-linecap="round"/>
+  <path d="M78 64 H82" stroke="#FFF7ED" stroke-width="4" stroke-linecap="round"/>
+  <text x="32" y="69" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#7C2D12">Z</text>
+  <text x="64" y="69" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#7C2D12">X</text>
+  <text x="96" y="69" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#7C2D12">Y</text>
+  <path d="M32 40 L64 28 L96 40" fill="none" stroke="#FFEDD5" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>
